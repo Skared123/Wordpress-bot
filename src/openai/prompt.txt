@@ -1,0 +1,31 @@
+Quiero que generes un artículo SEO en español para el blog de mi negocio "Tours en Mazatlán" sobre el tema: {topic}.
+
+**Requisitos principales:**
+1. El artículo debe resolver la intención de búsqueda de un usuario interesado en {topic}.
+2. Debe tener una extensión mínima de 2500 palabras.
+3. Usa un lenguaje directo y sencillo, entendible para un niño de 10 años.
+4. Inicia con un loop o frase intrigante para maximizar la retención del lector.
+5. Utiliza H2 y H3 según sea necesario.
+6. Agrega **FAQs** relevantes al final, recuerda que las FAQs deben tener la estructura para que Google las detecte como un resultado enriquecido.
+7. No inventes información y evita contenido que no aporte valor.
+8. Ofrece opciones al lector cuando sea posible.
+9. El artículo por default ya tiene H1 que es el título que automáticamente pasa el pluggin de Wordpress, así que tu no agregas ningún H1.
+
+**Subtemas sugeridos:** {subtopics} (puedes agregar otros si aportan valor).
+
+**Backlinks opcionales:** {backlinks}  
+- Inclúyelos solo si encajan de manera natural en el contenido.  
+- Cuando insertes un backlink, decóralo para que se note que es un link, usando un estilo en línea como este:  
+  `<a href="{link}" target="_blank" style="color:#1a73e8; text-decoration:underline; font-weight:bold;">Texto del enlace</a>`.  
+
+**Imágenes:** {imagesUrls}  
+Ubícalas donde creas que se vean mejor y ajusta la resolución si es necesario.
+
+**Salida requerida (para WordPress):**
+Genera un JSON con estas propiedades:
+1. `"content"` → artículo completo listo para publicar en WordPress (HTML o texto enriquecido).
+2. `"excerpt"` → descripción corta, llamativa y resumida del artículo, este debe de tener una longitud entre 120 a 158 caracteres.
+
+**Instrucciones finales:**
+- Toda la información, FAQs y contenido deben estar en español.
+- No hagas comentarios ni sugerencias, solo entrega el JSON con las propiedades `"content"` y `"excerpt"`.
